@@ -1,0 +1,17 @@
+# Build output
+target/
+
+# Local runtime data
+database/*.db
+database/*.db-*
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
